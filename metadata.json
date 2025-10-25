@@ -1,0 +1,5 @@
+{
+  "name": "Smart Planner App",
+  "description": "A smart planner application that helps you organize your tasks. It uses an AI API to provide intelligent task suggestions based on your goals.",
+  "requestFramePermissions": []
+}
